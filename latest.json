@@ -3,12 +3,22 @@
         {
             "type": "theme",
             "id": "doggy-smile",
-            "version": "1.7.2",
-            "url": "https://raw.githubusercontent.com/baptistevason/doggy-smile-paquets/main/doggy-smile-1.7.2.zip",
-            "sha256": "68058a278113989c2c92fa4cc21db37d0669aa440e3326c5c23293bcb3c03cbb",
-            "size": 22071,
-            "date": "2026-11-20",
-            "notes": "Ajout de la mention « CMS réalisé par BV » en pied de page."
+            "version": "1.8.0",
+            "url": "https://raw.githubusercontent.com/baptistevason/doggy-smile-paquets/main/doggy-smile-1.8.0.zip",
+            "sha256": "2907cd0421ba868f795cee7ac3a6eea65b1bfceca5aae7ade5ceb8e44e9407da",
+            "size": 22491,
+            "date": "2026-12-01",
+            "notes": "Page Noms de chien : annuaire A–Z comme Races."
+        },
+        {
+            "type": "extension",
+            "id": "doggy-home",
+            "version": "1.4.0",
+            "url": "https://raw.githubusercontent.com/baptistevason/doggy-smile-paquets/main/doggy-home-1.4.0.zip",
+            "sha256": "61c9cafcd3d751bb26b26a41d412723276e0a2120aff9929c18d0d54ba3fb85e",
+            "size": 10467,
+            "date": "2026-12-01",
+            "notes": "Page Noms de chien : annuaire A–Z comme Races."
         }
     ]
 }
