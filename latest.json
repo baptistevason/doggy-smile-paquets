@@ -3,12 +3,12 @@
         {
             "type": "theme",
             "id": "doggy-smile",
-            "version": "1.8.2",
-            "url": "https://raw.githubusercontent.com/baptistevason/doggy-smile-paquets/main/doggy-smile-1.8.2.zip",
-            "sha256": "4e76fd6d5f8b2f95427adefb85bd610d62a93e4bfd4f07012c725ec23eccff0f",
-            "size": 23878,
+            "version": "1.9.0",
+            "url": "https://raw.githubusercontent.com/baptistevason/doggy-smile-paquets/main/doggy-smile-1.9.0.zip",
+            "sha256": "deeb16f52d4b9eca83de82876a73578c08be5b8ba37e47f0e1c8361b1d178595",
+            "size": 24355,
             "date": "2026-12-02",
-            "notes": "Noms de chien : chaque lettre mène à sa page, reconnue même avec un titre long."
+            "notes": "Pages de lettres des noms de chien au format fiche : sommaire, texte élargi, A–Z dans l'en-tête"
         },
         {
             "type": "extension",
@@ -18,7 +18,7 @@
             "sha256": "61c9cafcd3d751bb26b26a41d412723276e0a2120aff9929c18d0d54ba3fb85e",
             "size": 10467,
             "date": "2026-12-02",
-            "notes": "Noms de chien : chaque lettre mène à sa page, reconnue même avec un titre long."
+            "notes": "Pages de lettres des noms de chien au format fiche : sommaire, texte élargi, A–Z dans l'en-tête"
         }
     ]
 }
